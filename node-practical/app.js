@@ -1,6 +1,14 @@
-const express = require("express");
-const app = express()
-const fs = require("fs");
-const { dirname } = require("path");
+function greetMe(name, callback){
+    setTimeout(()=>{
+        callback(null,"Good afternoon "+name)
+    }, 3000);
+}
 
-fs.writeFile(dirname,"text.txt")
+greetMe("David", (error, message)=>{
+    if(error){
+        console.log(error)
+    }
+    console.log(message)
+})
+
+console.log("I am free to handle this before David")

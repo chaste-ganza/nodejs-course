@@ -19,7 +19,7 @@
   "type": "module",
   "main": "main.js",
   "scripts": {
-    "start": "index",
+    "start": "node init && index",
     "test": "main"
   }
 }
